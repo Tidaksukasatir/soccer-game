@@ -1,10 +1,10 @@
 # Lumen Pitch — Five-a-side football
 
-![Lumen Pitch](https://img.shields.io/badge/make.fun-soccer_game-blue)
-![Lumen Pitch](https://img.shields.io/badge/players-5v5-green)
-![Lumen Pitch](https://img.shields.io/badge/offline-no_network-yellow)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Tidaksukasatir/soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Tidaksukasatir/soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
-An original five-a-side football game for the make.fun bounty **"Make the best soccer game"**. LUMEN (blue) takes on EMBER (red) in a 2-minute match under the lights: pass, press, shoot, and ride the hype to a Lumen Surge.
+An original five-a-side football game for the [make.fun bounty **"Make the best soccer game"**](https://make.fun/bounty/best-soccer-game-20261207-1600). LUMEN (blue) takes on EMBER (red) in a 2-minute match under the lights: pass, press, shoot, and ride the hype to a Lumen Surge.
 
 ## Play
 
